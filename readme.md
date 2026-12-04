@@ -5,8 +5,7 @@ Programmer | C/C++ dev | a bit of web development | Linux user
 
 I have passion for turning ideas into software and want to figure out how things work.
 
-|![](https://github-readme-stats.vercel.app/api/top-langs/?username=masterneko&layout=compact&theme=radical&hide_border=true&langs_count=3)|
-|---|
+![](https://github-stats-extended.vercel.app/api/top-langs?username=masterneko&layout=compact&langs_count=4&theme=dark)
 
 [Blog](https://masterneko.github.io)
 
